@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "Berkshire Swash";
+  src: url("../assets/fonts/berkshire-swash.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('../assets/fonts/dm-sans.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --espresso: #321d15;
+  --leather: #70432d;
+  --camel: #a7754c;
+  --sand: #d4b58e;
+  --cream: #f4eadc;
+  --ivory: #fff9f1;
+  --ink: #271b15;
+  --muted: #6e5144;
+  --line: #d4c0ac;
+  --font-brand: "Berkshire Swash", Georgia, serif;
+  --font-ui: "DM Sans", system-ui, sans-serif;
+  --font-body: var(--font-ui);
+  --gutter: clamp(1rem, 4.8vw, 4.5rem);
+  --radius: .25rem;
+}
